@@ -1,6 +1,6 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": true,
+  "cleanUrls": false,
+  "trailingSlash": false,
   "redirects": [
     { "source": "/privacy.html", "destination": "/privacy/", "permanent": true },
     { "source": "/ja/privacy", "destination": "/privacy/ja/", "permanent": true },
