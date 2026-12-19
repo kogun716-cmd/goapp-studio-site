@@ -119,10 +119,14 @@ a:focus-visible {
 .brand-mark {
   width: 32px;
   height: 32px;
-  border-radius: 9px;
-  overflow: hidden;
-  border: 1px solid rgba(24, 34, 47, 0.08);
   flex-shrink: 0;
+  display: inline-flex;
+}
+
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .brand-sub {
@@ -568,6 +572,13 @@ main {
   flex-wrap: wrap;
 }
 
+.footer-logo {
+  width: 176px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 0 10px -8px;
+}
+
 .footer-title {
   font-weight: 700;
   color: var(--text);
@@ -646,5 +657,14 @@ main {
 
   .footer-links {
     align-items: flex-start;
+  }
+
+  .brand-mark {
+    width: 28px;
+    height: 28px;
+  }
+
+  .footer-logo {
+    width: 152px;
   }
 }

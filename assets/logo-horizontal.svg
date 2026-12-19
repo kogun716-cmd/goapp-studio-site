@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" fill="none">
+  <defs>
+    <linearGradient id="v4fh-coral" x1="34" y1="168" x2="162" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6347"/>
+      <stop offset="52%" stop-color="#FF7B4E"/>
+      <stop offset="100%" stop-color="#FF965C"/>
+    </linearGradient>
+    <linearGradient id="v4fh-sky" x1="126" y1="20" x2="180" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#68C3FF"/>
+      <stop offset="55%" stop-color="#3BA1FF"/>
+      <stop offset="100%" stop-color="#298CEB"/>
+    </linearGradient>
+  </defs>
+  <!-- Symbol scaled cleanly into optical box centered vertically with wordmark -->
+  <g transform="translate(14, 16) scale(0.66)">
+    <path
+      d="M 92 44 L 78 44 A 34 34 0 0 0 44 78 L 44 122 A 34 34 0 0 0 78 156 L 122 156 A 34 34 0 0 0 156 122 L 156 108"
+      stroke="url(#v4fh-coral)"
+      stroke-width="26"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <rect
+      x="126"
+      y="20"
+      width="54"
+      height="54"
+      rx="17"
+      fill="url(#v4fh-sky)"
+    />
+  </g>
+  <!-- Wordmark: GoApp Studio (Studio enhanced to weight 500 + #5E6778 for crisp small-header legibility) -->
+  <text
+    x="164"
+    y="102"
+    font-family="'Nunito', 'SF Pro Rounded', ui-rounded, 'Arial Rounded MT Bold', -apple-system, sans-serif"
+    font-size="68"
+    letter-spacing="-1.6"
+  >
+    <tspan font-weight="700" fill="#3E4656">GoApp</tspan>
+    <tspan dx="12" font-weight="500" fill="#5E6778" letter-spacing="-0.6">Studio</tspan>
+  </text>
+</svg>

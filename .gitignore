@@ -2,3 +2,8 @@
 .vercel
 agy.log
 spec.txt
+
+# Logo drafts & work notes (never commit/deploy)
+logo_proposals*/
+shinjeom_card_result.md
+logo_deploy_result.md

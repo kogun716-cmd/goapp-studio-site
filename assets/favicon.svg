@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="23 12 165 165" width="165" height="165" fill="none">
+  <defs>
+    <linearGradient id="gm-coral" x1="34" y1="168" x2="162" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6347"/>
+      <stop offset="52%" stop-color="#FF7B4E"/>
+      <stop offset="100%" stop-color="#FF965C"/>
+    </linearGradient>
+    <linearGradient id="gm-sky" x1="126" y1="20" x2="180" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#68C3FF"/>
+      <stop offset="55%" stop-color="#3BA1FF"/>
+      <stop offset="100%" stop-color="#298CEB"/>
+    </linearGradient>
+  </defs>
+  <path
+    d="M 92 44 L 78 44 A 34 34 0 0 0 44 78 L 44 122 A 34 34 0 0 0 78 156 L 122 156 A 34 34 0 0 0 156 122 L 156 108"
+    stroke="url(#gm-coral)"
+    stroke-width="26"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="126"
+    y="20"
+    width="54"
+    height="54"
+    rx="17"
+    fill="url(#gm-sky)"
+  />
+</svg>

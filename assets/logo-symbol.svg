@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="v4f-coral" x1="34" y1="168" x2="162" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6347"/>
+      <stop offset="52%" stop-color="#FF7B4E"/>
+      <stop offset="100%" stop-color="#FF965C"/>
+    </linearGradient>
+    <linearGradient id="v4f-sky" x1="126" y1="20" x2="180" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#68C3FF"/>
+      <stop offset="55%" stop-color="#3BA1FF"/>
+      <stop offset="100%" stop-color="#298CEB"/>
+    </linearGradient>
+  </defs>
+  <!-- Open Coral App-Cradle (270-degree organic rounded frame, zero triangles) -->
+  <path
+    d="M 92 44 L 78 44 A 34 34 0 0 0 44 78 L 44 122 A 34 34 0 0 0 78 156 L 122 156 A 34 34 0 0 0 156 122 L 156 108"
+    stroke="url(#v4f-coral)"
+    stroke-width="26"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Rising Sky-Blue App Tile (shifted +8, -8 up-right for crisp 21u separation at 16-24px) -->
+  <rect
+    x="126"
+    y="20"
+    width="54"
+    height="54"
+    rx="17"
+    fill="url(#v4f-sky)"
+  />
+</svg>
